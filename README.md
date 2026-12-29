@@ -85,6 +85,15 @@ cmake --build --preset dev --target vectors_sandbox vectors_sandbox_3d
 
 Tüm check exe'leri `build/<preset>/bin/` altına yazılır ve CTest'e `phaseNN.check` adıyla kaydolur. Check exe'si sözleşmesi `AGENTS.md` §9'da, her fazın zorunlu check listesi `docs/ROADMAP.md`'dedir.
 
+## Lisans
+
+Bu proje çift lisanslıdır: kullanıcı aşağıdaki lisanslardan birini seçebilir.
+
+- [MIT Lisansı](LICENSE-MIT)
+- [Apache Lisansı 2.0](LICENSE-APACHE)
+
+SPDX kimliği: `MIT OR Apache-2.0`
+
 ## Çevrimdışı bağımlılıklar
 
 Catch2 kaynağı `FetchContent` ile `v3.8.1`, GLFW `3.4` ve GLAD `v2.0.8` etiketlerinden çekilir. İnternet yoksa kaynaklar önceden indirilip configure sırasında `-DFETCHCONTENT_SOURCE_DIR_CATCH2=<yerel-yol>`, `-DFETCHCONTENT_SOURCE_DIR_GLFW=<yerel-yol>` ve `-DFETCHCONTENT_SOURCE_DIR_GLAD=<yerel-yol>` verilebilir; çekirdek kütüphane `vectors` yalnızca C++ standart kütüphanesini kullanır, render bağımlılıkları yalnızca sandbox katmanındadır.
