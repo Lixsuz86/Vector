@@ -1,0 +1,19 @@
+# Build trees
+build/
+out/
+cmake-build-*/
+
+# Editor / IDE
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Tooling caches
+.cache/
+compile_commands.json
+
+# OS files
+.DS_Store
+Thumbs.db
